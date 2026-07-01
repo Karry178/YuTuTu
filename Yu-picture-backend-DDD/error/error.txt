@@ -1,0 +1,174 @@
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@248c40c4] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@13467159 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,userAccount,userPassword,userName,userAvatar,userProfile,userRole,editTime,createTime,updateTime,isDelete FROM user WHERE id=? AND isDelete=0
+==> Parameters: 1986223308726427649(Long)
+<==    Columns: id, userAccount, userPassword, userName, userAvatar, userProfile, userRole, editTime, createTime, updateTime, isDelete
+<==        Row: 1986223308726427649, Karry, 96b6e31974c9fde5cb25e65135750d66, 程序员Karry, https://i.pinimg.com/1200x/f2/c0/ab/f2c0ab43079ac4d7eece8e67c0b6e7fb.jpg, null, admin, 2025-11-06 08:05:02, 2025-11-06 08:05:02, 2025-11-08 17:20:52, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@248c40c4]
+Creating a new SqlSession
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1fabf123] was not registered for synchronization because synchronization is not active
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4a10249b] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@730323692 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,userAccount,userPassword,userName,userAvatar,userProfile,userRole,editTime,createTime,updateTime,isDelete FROM user WHERE id=? AND isDelete=0
+JDBC Connection [HikariProxyConnection@274701491 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,url,thumbnailUrl,name,introduction,category,tags,picSize,picWidth,picHeight,picScale,picFormat,picColor,userId,spaceId,reviewStatus,reviewMessage,reviewId,reviewTime,createTime,editTime,updateTime,isDelete FROM picture WHERE id=? AND isDelete=0
+==> Parameters: 1986223308726427649(Long)
+==> Parameters: 2010632961939611650(Long)
+<==    Columns: id, userAccount, userPassword, userName, userAvatar, userProfile, userRole, editTime, createTime, updateTime, isDelete
+<==        Row: 1986223308726427649, Karry, 96b6e31974c9fde5cb25e65135750d66, 程序员Karry, https://i.pinimg.com/1200x/f2/c0/ab/f2c0ab43079ac4d7eece8e67c0b6e7fb.jpg, null, admin, 2025-11-06 08:05:02, 2025-11-06 08:05:02, 2025-11-08 17:20:52, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1fabf123]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@128dc5e9] was not registered for synchronization because synchronization is not active
+<==    Columns: id, url, thumbnailUrl, name, introduction, category, tags, picSize, picWidth, picHeight, picScale, picFormat, picColor, userId, spaceId, reviewStatus, reviewMessage, reviewId, reviewTime, createTime, editTime, updateTime, isDelete
+<==        Row: 2010632961939611650, https://yupicture-1375843739.cos.ap-chengdu.myqcloud.com/space/2009535827909464066/Mon,_12_Jan_2026_08-40-26_GMT_0d52r8JZ996dzZu2.webp, https://yupicture-1375843739.cos.ap-chengdu.myqcloud.com/space/2009535827909464066/Mon,_12_Jan_2026_08-40-26_GMT_0d52r8JZ996dzZu2thumbnail.png, 赛博朋克女生, null, null, null, 53478, 810, 456, 1.78, webp, 0xe0e0e0, 1986223308726427649, 2009535827909464066, 1, 管理员自动过审, 1986223308726427649, 2026-01-12 16:40:28, 2026-01-12 16:40:28, 2026-01-12 16:40:28, 2026-01-12 16:40:28, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4a10249b]
+JDBC Connection [HikariProxyConnection@1737292702 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,spaceId,userId,spaceRole,createTime,updateTime FROM space_user WHERE (userId = ?)
+==> Parameters: 1986223308726427649(Long)
+<==    Columns: id, spaceId, userId, spaceRole, createTime, updateTime
+<==        Row: 2, 2009535827909464066, 1986223308726427649, admin, 2026-01-09 16:00:48, 2026-01-09 16:00:48
+<==        Row: 5, 2009538759195312129, 1986223308726427649, admin, 2026-01-09 16:12:27, 2026-01-09 16:12:27
+<==        Row: 6, 2009544448944840705, 1986223308726427649, admin, 2026-01-09 16:35:03, 2026-01-09 16:35:03
+<==      Total: 3
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@128dc5e9]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@22929683] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1496140541 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,userAccount,userPassword,userName,userAvatar,userProfile,userRole,editTime,createTime,updateTime,isDelete FROM user WHERE id IN ( ? ) AND isDelete=0
+==> Parameters: 1986223308726427649(Long)
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@19baab5f] was not registered for synchronization because synchronization is not active
+<==    Columns: id, userAccount, userPassword, userName, userAvatar, userProfile, userRole, editTime, createTime, updateTime, isDelete
+<==        Row: 1986223308726427649, Karry, 96b6e31974c9fde5cb25e65135750d66, 程序员Karry, https://i.pinimg.com/1200x/f2/c0/ab/f2c0ab43079ac4d7eece8e67c0b6e7fb.jpg, null, admin, 2025-11-06 08:05:02, 2025-11-06 08:05:02, 2025-11-08 17:20:52, 0
+JDBC Connection [HikariProxyConnection@1020922102 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,spaceId,userId FROM picture WHERE isDelete=0 AND (id = ?)
+<==      Total: 1
+==> Parameters: 2010632961939611650(Long)
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@22929683]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@63b339ce] was not registered for synchronization because synchronization is not active
+<==    Columns: id, spaceId, userId
+<==        Row: 2010632961939611650, 2009535827909464066, 1986223308726427649
+JDBC Connection [HikariProxyConnection@1350237671 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,spaceName,spaceLevel,spaceType,maxSize,maxCount,totalSize,totalCount,userId,createTime,editTime,updateTime,isDelete FROM space WHERE id IN ( ? , ? , ? ) AND isDelete=0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@19baab5f]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4f502bb5] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@2115097773 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,spaceName,spaceLevel,spaceType,maxSize,maxCount,totalSize,totalCount,userId,createTime,editTime,updateTime,isDelete FROM space WHERE id=? AND isDelete=0
+==> Parameters: 2009544448944840705(Long), 2009535827909464066(Long), 2009538759195312129(Long)
+==> Parameters: 2009535827909464066(Long)
+<==    Columns: id, spaceName, spaceLevel, spaceType, maxSize, maxCount, totalSize, totalCount, userId, createTime, editTime, updateTime, isDelete
+<==    Columns: id, spaceName, spaceLevel, spaceType, maxSize, maxCount, totalSize, totalCount, userId, createTime, editTime, updateTime, isDelete
+<==        Row: 2009535827909464066, 李四的团队测试旗舰空间, 2, 1, 10485760000, 10000, 1395430, 5, 1986223308726427649, 2026-01-09 16:00:48, 2026-01-09 16:00:48, 2026-01-12 16:50:34, 0
+<==        Row: 2009535827909464066, 李四的团队测试旗舰空间, 2, 1, 10485760000, 10000, 1395430, 5, 1986223308726427649, 2026-01-09 16:00:48, 2026-01-09 16:00:48, 2026-01-12 16:50:34, 0
+<==      Total: 1
+<==        Row: 2009544448944840705, 李四的团队测试旗舰空间, 2, 1, 10485760000, 10000, 0, 0, 1986223308726427649, 2026-01-09 16:35:03, 2026-01-09 16:35:03, 2026-01-09 16:35:03, 0
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4f502bb5]
+<==      Total: 2
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@63b339ce]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1942fc4c] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@556843091 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,spaceId,userId,spaceRole,createTime,updateTime FROM space_user WHERE (spaceId = ? AND userId = ?)
+==> Parameters: 2009535827909464066(Long), 1986223308726427649(Long)
+<==    Columns: id, spaceId, userId, spaceRole, createTime, updateTime
+<==        Row: 2, 2009535827909464066, 1986223308726427649, admin, 2026-01-09 16:00:48, 2026-01-09 16:00:48
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1942fc4c]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@79b669d6] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@2006473264 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,userAccount,userPassword,userName,userAvatar,userProfile,userRole,editTime,createTime,updateTime,isDelete FROM user WHERE id=? AND isDelete=0
+==> Parameters: 1986223308726427649(Long)
+<==    Columns: id, userAccount, userPassword, userName, userAvatar, userProfile, userRole, editTime, createTime, updateTime, isDelete
+<==        Row: 1986223308726427649, Karry, 96b6e31974c9fde5cb25e65135750d66, 程序员Karry, https://i.pinimg.com/1200x/f2/c0/ab/f2c0ab43079ac4d7eece8e67c0b6e7fb.jpg, null, admin, 2025-11-06 08:05:02, 2025-11-06 08:05:02, 2025-11-08 17:20:52, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@79b669d6]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1de37cfb] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1473334856 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,spaceName,spaceLevel,spaceType,maxSize,maxCount,totalSize,totalCount,userId,createTime,editTime,updateTime,isDelete FROM space WHERE id=? AND isDelete=0
+==> Parameters: 2009535827909464066(Long)
+<==    Columns: id, spaceName, spaceLevel, spaceType, maxSize, maxCount, totalSize, totalCount, userId, createTime, editTime, updateTime, isDelete
+<==        Row: 2009535827909464066, 李四的团队测试旗舰空间, 2, 1, 10485760000, 10000, 1395430, 5, 1986223308726427649, 2026-01-09 16:00:48, 2026-01-09 16:00:48, 2026-01-12 16:50:34, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1de37cfb]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5bef4eab] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1567487369 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,userAccount,userPassword,userName,userAvatar,userProfile,userRole,editTime,createTime,updateTime,isDelete FROM user WHERE id=? AND isDelete=0
+==> Parameters: 1986223308726427649(Long)
+<==    Columns: id, userAccount, userPassword, userName, userAvatar, userProfile, userRole, editTime, createTime, updateTime, isDelete
+<==        Row: 1986223308726427649, Karry, 96b6e31974c9fde5cb25e65135750d66, 程序员Karry, https://i.pinimg.com/1200x/f2/c0/ab/f2c0ab43079ac4d7eece8e67c0b6e7fb.jpg, null, admin, 2025-11-06 08:05:02, 2025-11-06 08:05:02, 2025-11-08 17:20:52, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5bef4eab]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@c08432f] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@758373907 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,spaceId,userId,spaceRole,createTime,updateTime FROM space_user WHERE (spaceId = ? AND userId = ?)
+==> Parameters: 2009535827909464066(Long), 1986223308726427649(Long)
+<==    Columns: id, spaceId, userId, spaceRole, createTime, updateTime
+<==        Row: 2, 2009535827909464066, 1986223308726427649, admin, 2026-01-09 16:00:48, 2026-01-09 16:00:48
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@c08432f]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5526f58] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1267549670 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,userAccount,userPassword,userName,userAvatar,userProfile,userRole,editTime,createTime,updateTime,isDelete FROM user WHERE id=? AND isDelete=0
+==> Parameters: 1986223308726427649(Long)
+<==    Columns: id, userAccount, userPassword, userName, userAvatar, userProfile, userRole, editTime, createTime, updateTime, isDelete
+<==        Row: 1986223308726427649, Karry, 96b6e31974c9fde5cb25e65135750d66, 程序员Karry, https://i.pinimg.com/1200x/f2/c0/ab/f2c0ab43079ac4d7eece8e67c0b6e7fb.jpg, null, admin, 2025-11-06 08:05:02, 2025-11-06 08:05:02, 2025-11-08 17:20:52, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5526f58]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@621b85f3] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1956974151 wrapping com.mysql.cj.jdbc.ConnectionImpl@4151e7bb] will not be managed by Spring
+==>  Preparing: SELECT id,userAccount,userPassword,userName,userAvatar,userProfile,userRole,editTime,createTime,updateTime,isDelete FROM user WHERE id=? AND isDelete=0
+==> Parameters: 1986223308726427649(Long)
+<==    Columns: id, userAccount, userPassword, userName, userAvatar, userProfile, userRole, editTime, createTime, updateTime, isDelete
+<==        Row: 1986223308726427649, Karry, 96b6e31974c9fde5cb25e65135750d66, 程序员Karry, https://i.pinimg.com/1200x/f2/c0/ab/f2c0ab43079ac4d7eece8e67c0b6e7fb.jpg, null, admin, 2025-11-06 08:05:02, 2025-11-06 08:05:02, 2025-11-08 17:20:52, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@621b85f3]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51c754c2] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1193946869 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,userAccount,userPassword,userName,userAvatar,userProfile,userRole,editTime,createTime,updateTime,isDelete FROM user WHERE id=? AND isDelete=0
+==> Parameters: 1986223308726427649(Long)
+<==    Columns: id, userAccount, userPassword, userName, userAvatar, userProfile, userRole, editTime, createTime, updateTime, isDelete
+<==        Row: 1986223308726427649, Karry, 96b6e31974c9fde5cb25e65135750d66, 程序员Karry, https://i.pinimg.com/1200x/f2/c0/ab/f2c0ab43079ac4d7eece8e67c0b6e7fb.jpg, null, admin, 2025-11-06 08:05:02, 2025-11-06 08:05:02, 2025-11-08 17:20:52, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51c754c2]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@23d44a29] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1214151637 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,url,thumbnailUrl,name,introduction,category,tags,picSize,picWidth,picHeight,picScale,picFormat,picColor,userId,spaceId,reviewStatus,reviewMessage,reviewId,reviewTime,createTime,editTime,updateTime,isDelete FROM picture WHERE id=? AND isDelete=0
+==> Parameters: 2010632961939611650(String)
+<==    Columns: id, url, thumbnailUrl, name, introduction, category, tags, picSize, picWidth, picHeight, picScale, picFormat, picColor, userId, spaceId, reviewStatus, reviewMessage, reviewId, reviewTime, createTime, editTime, updateTime, isDelete
+<==        Row: 2010632961939611650, https://yupicture-1375843739.cos.ap-chengdu.myqcloud.com/space/2009535827909464066/Mon,_12_Jan_2026_08-40-26_GMT_0d52r8JZ996dzZu2.webp, https://yupicture-1375843739.cos.ap-chengdu.myqcloud.com/space/2009535827909464066/Mon,_12_Jan_2026_08-40-26_GMT_0d52r8JZ996dzZu2thumbnail.png, 赛博朋克女生, null, null, null, 53478, 810, 456, 1.78, webp, 0xe0e0e0, 1986223308726427649, 2009535827909464066, 1, 管理员自动过审, 1986223308726427649, 2026-01-12 16:40:28, 2026-01-12 16:40:28, 2026-01-12 16:40:28, 2026-01-12 16:40:28, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@23d44a29]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3ecc50e2] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@1061732368 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,spaceName,spaceLevel,spaceType,maxSize,maxCount,totalSize,totalCount,userId,createTime,editTime,updateTime,isDelete FROM space WHERE id=? AND isDelete=0
+==> Parameters: 2009535827909464066(Long)
+<==    Columns: id, spaceName, spaceLevel, spaceType, maxSize, maxCount, totalSize, totalCount, userId, createTime, editTime, updateTime, isDelete
+<==        Row: 2009535827909464066, 李四的团队测试旗舰空间, 2, 1, 10485760000, 10000, 1395430, 5, 1986223308726427649, 2026-01-09 16:00:48, 2026-01-09 16:00:48, 2026-01-12 16:50:34, 0
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3ecc50e2]
+Creating a new SqlSession
+SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@77d81d1d] was not registered for synchronization because synchronization is not active
+JDBC Connection [HikariProxyConnection@726599748 wrapping com.mysql.cj.jdbc.ConnectionImpl@145853f] will not be managed by Spring
+==>  Preparing: SELECT id,spaceId,userId,spaceRole,createTime,updateTime FROM space_user WHERE (spaceId = ? AND userId = ?)
+==> Parameters: 2009535827909464066(Long), 1986223308726427649(Long)
+<==    Columns: id, spaceId, userId, spaceRole, createTime, updateTime
+<==        Row: 2, 2009535827909464066, 1986223308726427649, admin, 2026-01-09 16:00:48, 2026-01-09 16:00:48
+<==      Total: 1
+Closing non transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@77d81d1d]

@@ -2,9 +2,13 @@
 import axios from 'axios'
 import { message } from 'ant-design-vue'
 
+// 前端项目部署配置：区分开发和生产环境
+const DEV_BASE_URL: "http://localhost:8123" = "http://localhost:8123";
+const PROD_BASE_URL: "http://192.168.0.103" = "http://192.168.0.103";
+
 // 1.创建Axios实例
 const myAxios = axios.create({
-  baseURL: 'http://localhost:8123', // 设置请求的baseURL
+  baseURL: PROD_BASE_URL, // 设置请求的baseURL
   timeout: 60000, // 请求超时时间：60秒 -> 6万ms
   withCredentials: true, // 允许携带cookie
 });

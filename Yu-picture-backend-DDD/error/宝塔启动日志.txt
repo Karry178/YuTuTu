@@ -1,0 +1,207 @@
+root@admin03:~# ls -lh /www/wwwlogs/java/springboot
+total 348K
+-rw-rw-rw- 1 springboot springboot 115K Nov  2 18:22 UserCentre_Backend.log
+-rw-rw-rw- 1 www        www         74K Mar 11 13:39 YuTuTu_Backend.log
+-rw-rw-rw- 1 www        www        144K Nov 10 13:47 Yupao_Backend.log
+root@admin03:~# tail -n 200 /www/wwwlogs/java/springboot/YuTuTu_Backend.log
+2026-03-11 13:32:57.383  INFO 7625 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-11 13:32:57.604  INFO 7625 --- [           main] org.quartz.impl.StdSchedulerFactory      : Using default implementation for ThreadExecutor
+2026-03-11 13:32:57.626  INFO 7625 --- [           main] org.quartz.core.SchedulerSignalerImpl    : Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-03-11 13:32:57.626  INFO 7625 --- [           main] org.quartz.core.QuartzScheduler          : Quartz Scheduler v.2.3.2 created.
+2026-03-11 13:32:57.627  INFO 7625 --- [           main] org.quartz.simpl.RAMJobStore             : RAMJobStore initialized.
+2026-03-11 13:32:57.627  INFO 7625 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-03-11 13:32:57.627  INFO 7625 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-03-11 13:32:57.627  INFO 7625 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler version: 2.3.2
+2026-03-11 13:32:57.628  INFO 7625 --- [           main] org.quartz.core.QuartzScheduler          : JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@748ac6f3
+2026-03-11 13:32:58.042  INFO 7625 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8123 (http) with context path '/api'
+2026-03-11 13:32:58.043  INFO 7625 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-03-11 13:32:58.045  INFO 7625 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-03-11 13:32:58.078  INFO 7625 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-03-11 13:32:58.371  INFO 7625 --- [           main] o.s.s.quartz.SchedulerFactoryBean        : Starting Quartz Scheduler now
+2026-03-11 13:32:58.372  INFO 7625 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-03-11 13:32:58.944  INFO 7625 --- [           main] s.a.ScheduledAnnotationBeanPostProcessor : No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2026-03-11 13:32:58.954  INFO 7625 --- [           main] c.y.y.YuPictureBackendApplication        : Started YuPictureBackendApplication in 7.124 seconds (JVM running for 7.632)
+2026-03-11 13:35:53.693  INFO 7625 --- [ionShutdownHook] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-03-11 13:35:53.772  INFO 7625 --- [ionShutdownHook] o.s.s.quartz.SchedulerFactoryBean        : Shutting down Quartz Scheduler
+2026-03-11 13:35:53.772  INFO 7625 --- [ionShutdownHook] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-03-11 13:35:53.772  INFO 7625 --- [ionShutdownHook] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-03-11 13:35:53.773  INFO 7625 --- [ionShutdownHook] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-03-11 13:35:53.777  INFO 7625 --- [ionShutdownHook] c.qcloud.cos.http.DefaultCosHttpClient   : shutdown stackTrace:
+Class: com.qcloud.cos.http.DefaultCosHttpClient, Method: shutdown, Line: 147
+Class: com.qcloud.cos.COSClient, Method: shutdown, Line: 183
+Class: jdk.internal.reflect.NativeMethodAccessorImpl, Method: invoke0, Line: -2
+Class: jdk.internal.reflect.NativeMethodAccessorImpl, Method: invoke, Line: 77
+Class: jdk.internal.reflect.DelegatingMethodAccessorImpl, Method: invoke, Line: 43
+Class: java.lang.reflect.Method, Method: invoke, Line: 568
+Class: org.springframework.beans.factory.support.DisposableBeanAdapter, Method: invokeCustomDestroyMethod, Line: 319
+Class: org.springframework.beans.factory.support.DisposableBeanAdapter, Method: destroy, Line: 253
+Class: org.springframework.beans.factory.support.DefaultSingletonBeanRegistry, Method: destroyBean, Line: 587
+Class: org.springframework.beans.factory.support.DefaultSingletonBeanRegistry, Method: destroySingleton, Line: 559
+Class: org.springframework.beans.factory.support.DefaultListableBeanFactory, Method: destroySingleton, Line: 1163
+Class: org.springframework.beans.factory.support.DefaultSingletonBeanRegistry, Method: destroySingletons, Line: 520
+Class: org.springframework.beans.factory.support.DefaultListableBeanFactory, Method: destroySingletons, Line: 1156
+Class: org.springframework.context.support.AbstractApplicationContext, Method: destroyBeans, Line: 1106
+Class: org.springframework.context.support.AbstractApplicationContext, Method: doClose, Line: 1075
+Class: org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext, Method: doClose, Line: 172
+Class: org.springframework.context.support.AbstractApplicationContext, Method: close, Line: 1021
+Class: org.springframework.boot.SpringApplicationShutdownHook, Method: closeAndWait, Line: 145
+Class: java.lang.Iterable, Method: forEach, Line: 75
+Class: org.springframework.boot.SpringApplicationShutdownHook, Method: run, Line: 114
+Class: java.lang.Thread, Method: run, Line: 833
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.6.13)
+
+2026-03-11 13:35:57.565  INFO 7881 --- [           main] c.y.y.YuPictureBackendApplication        : Starting YuPictureBackendApplication using Java 17.0.8 on admin03 with PID 7881 (/www/wwwroot/Yupi_Project/YuTuTu_Backend/yu-picture-backend-0.0.1-SNAPSHOT.jar started by www in /www/wwwroot/Yupi_Project/YuTuTu_Backend)
+2026-03-11 13:35:57.568  INFO 7881 --- [           main] c.y.y.YuPictureBackendApplication        : The following 1 profile is active: "prod"
+2026-03-11 13:35:58.872  INFO 7881 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-11 13:35:58.875  INFO 7881 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-11 13:35:58.907  INFO 7881 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+2026-03-11 13:35:59.082  WARN 7881 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : Skipping MapperFactoryBean with name 'pictureMapper' and 'com.yupi.yupicturebackend.mapper.PictureMapper' mapperInterface. Bean already defined with the same name!
+2026-03-11 13:35:59.083  WARN 7881 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : Skipping MapperFactoryBean with name 'spaceMapper' and 'com.yupi.yupicturebackend.mapper.SpaceMapper' mapperInterface. Bean already defined with the same name!
+2026-03-11 13:35:59.083  WARN 7881 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : Skipping MapperFactoryBean with name 'spaceUserMapper' and 'com.yupi.yupicturebackend.mapper.SpaceUserMapper' mapperInterface. Bean already defined with the same name!
+2026-03-11 13:35:59.083  WARN 7881 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : Skipping MapperFactoryBean with name 'userMapper' and 'com.yupi.yupicturebackend.mapper.UserMapper' mapperInterface. Bean already defined with the same name!
+2026-03-11 13:35:59.083  WARN 7881 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.yupi.yupicturebackend.mapper]' package. Please check your configuration.
+2026-03-11 13:35:59.897  INFO 7881 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8123 (http)
+2026-03-11 13:35:59.917  INFO 7881 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-11 13:35:59.917  INFO 7881 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-03-11 13:36:00.030  INFO 7881 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-03-11 13:36:00.030  INFO 7881 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2120 ms
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Get /192.168.0.103 network interface 
+Get network interface info: name:ens33 (ens33)
+Initialization Sequence datacenterId:13 workerId:28
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.14 
+____ ____    ___ ____ _  _ ____ _  _ 
+[__  |__| __  |  |  | |_/  |___ |\ | 
+___] |  |     |  |__| | \_ |___ | \| 
+https://sa-token.cc (v1.39.0)
+2026-03-11 13:36:02.367  INFO 7881 --- [           main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2ddc8ecb
+2026-03-11 13:36:02.384  INFO 7881 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-11 13:36:02.615  INFO 7881 --- [           main] org.quartz.impl.StdSchedulerFactory      : Using default implementation for ThreadExecutor
+2026-03-11 13:36:02.631  INFO 7881 --- [           main] org.quartz.core.SchedulerSignalerImpl    : Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-03-11 13:36:02.632  INFO 7881 --- [           main] org.quartz.core.QuartzScheduler          : Quartz Scheduler v.2.3.2 created.
+2026-03-11 13:36:02.633  INFO 7881 --- [           main] org.quartz.simpl.RAMJobStore             : RAMJobStore initialized.
+2026-03-11 13:36:02.634  INFO 7881 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-03-11 13:36:02.634  INFO 7881 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-03-11 13:36:02.634  INFO 7881 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler version: 2.3.2
+2026-03-11 13:36:02.634  INFO 7881 --- [           main] org.quartz.core.QuartzScheduler          : JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@428bdd72
+2026-03-11 13:36:03.092  INFO 7881 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8123 (http) with context path '/api'
+2026-03-11 13:36:03.093  INFO 7881 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-03-11 13:36:03.096  INFO 7881 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-03-11 13:36:03.136  INFO 7881 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-03-11 13:36:03.506  INFO 7881 --- [           main] o.s.s.quartz.SchedulerFactoryBean        : Starting Quartz Scheduler now
+2026-03-11 13:36:03.506  INFO 7881 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-03-11 13:36:04.083  INFO 7881 --- [           main] s.a.ScheduledAnnotationBeanPostProcessor : No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2026-03-11 13:36:04.092  INFO 7881 --- [           main] c.y.y.YuPictureBackendApplication        : Started YuPictureBackendApplication in 6.997 seconds (JVM running for 7.483)
+2026-03-11 13:39:20.116  INFO 7881 --- [ionShutdownHook] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-03-11 13:39:20.194  INFO 7881 --- [ionShutdownHook] o.s.s.quartz.SchedulerFactoryBean        : Shutting down Quartz Scheduler
+2026-03-11 13:39:20.194  INFO 7881 --- [ionShutdownHook] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED shutting down.
+2026-03-11 13:39:20.194  INFO 7881 --- [ionShutdownHook] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED paused.
+2026-03-11 13:39:20.194  INFO 7881 --- [ionShutdownHook] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED shutdown complete.
+2026-03-11 13:39:20.199  INFO 7881 --- [ionShutdownHook] c.qcloud.cos.http.DefaultCosHttpClient   : shutdown stackTrace:
+Class: com.qcloud.cos.http.DefaultCosHttpClient, Method: shutdown, Line: 147
+Class: com.qcloud.cos.COSClient, Method: shutdown, Line: 183
+Class: jdk.internal.reflect.NativeMethodAccessorImpl, Method: invoke0, Line: -2
+Class: jdk.internal.reflect.NativeMethodAccessorImpl, Method: invoke, Line: 77
+Class: jdk.internal.reflect.DelegatingMethodAccessorImpl, Method: invoke, Line: 43
+Class: java.lang.reflect.Method, Method: invoke, Line: 568
+Class: org.springframework.beans.factory.support.DisposableBeanAdapter, Method: invokeCustomDestroyMethod, Line: 319
+Class: org.springframework.beans.factory.support.DisposableBeanAdapter, Method: destroy, Line: 253
+Class: org.springframework.beans.factory.support.DefaultSingletonBeanRegistry, Method: destroyBean, Line: 587
+Class: org.springframework.beans.factory.support.DefaultSingletonBeanRegistry, Method: destroySingleton, Line: 559
+Class: org.springframework.beans.factory.support.DefaultListableBeanFactory, Method: destroySingleton, Line: 1163
+Class: org.springframework.beans.factory.support.DefaultSingletonBeanRegistry, Method: destroySingletons, Line: 520
+Class: org.springframework.beans.factory.support.DefaultListableBeanFactory, Method: destroySingletons, Line: 1156
+Class: org.springframework.context.support.AbstractApplicationContext, Method: destroyBeans, Line: 1106
+Class: org.springframework.context.support.AbstractApplicationContext, Method: doClose, Line: 1075
+Class: org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext, Method: doClose, Line: 172
+Class: org.springframework.context.support.AbstractApplicationContext, Method: close, Line: 1021
+Class: org.springframework.boot.SpringApplicationShutdownHook, Method: closeAndWait, Line: 145
+Class: java.lang.Iterable, Method: forEach, Line: 75
+Class: org.springframework.boot.SpringApplicationShutdownHook, Method: run, Line: 114
+Class: java.lang.Thread, Method: run, Line: 833
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.6.13)
+
+2026-03-11 13:39:24.064  INFO 8144 --- [           main] c.y.y.YuPictureBackendApplication        : Starting YuPictureBackendApplication using Java 17.0.8 on admin03 with PID 8144 (/www/wwwroot/Yupi_Project/YuTuTu_Backend/yu-picture-backend-0.0.1-SNAPSHOT.jar started by www in /www/wwwroot/Yupi_Project/YuTuTu_Backend)
+2026-03-11 13:39:24.066  INFO 8144 --- [           main] c.y.y.YuPictureBackendApplication        : The following 1 profile is active: "prod"
+2026-03-11 13:39:25.397  INFO 8144 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-03-11 13:39:25.399  INFO 8144 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-03-11 13:39:25.429  INFO 8144 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2026-03-11 13:39:25.604  WARN 8144 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : Skipping MapperFactoryBean with name 'pictureMapper' and 'com.yupi.yupicturebackend.mapper.PictureMapper' mapperInterface. Bean already defined with the same name!
+2026-03-11 13:39:25.604  WARN 8144 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : Skipping MapperFactoryBean with name 'spaceMapper' and 'com.yupi.yupicturebackend.mapper.SpaceMapper' mapperInterface. Bean already defined with the same name!
+2026-03-11 13:39:25.604  WARN 8144 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : Skipping MapperFactoryBean with name 'spaceUserMapper' and 'com.yupi.yupicturebackend.mapper.SpaceUserMapper' mapperInterface. Bean already defined with the same name!
+2026-03-11 13:39:25.604  WARN 8144 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : Skipping MapperFactoryBean with name 'userMapper' and 'com.yupi.yupicturebackend.mapper.UserMapper' mapperInterface. Bean already defined with the same name!
+2026-03-11 13:39:25.604  WARN 8144 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[com.yupi.yupicturebackend.mapper]' package. Please check your configuration.
+2026-03-11 13:39:26.365  INFO 8144 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8123 (http)
+2026-03-11 13:39:26.386  INFO 8144 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-11 13:39:26.387  INFO 8144 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.68]
+2026-03-11 13:39:26.486  INFO 8144 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/api]    : Initializing Spring embedded WebApplicationContext
+2026-03-11 13:39:26.487  INFO 8144 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2067 ms
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Get /192.168.0.103 network interface 
+Get network interface info: name:ens33 (ens33)
+Initialization Sequence datacenterId:13 workerId:27
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.14 
+____ ____    ___ ____ _  _ ____ _  _ 
+[__  |__| __  |  |  | |_/  |___ |\ | 
+___] |  |     |  |__| | \_ |___ | \| 
+https://sa-token.cc (v1.39.0)
+2026-03-11 13:39:28.991  INFO 8144 --- [           main] m.e.s.MybatisPlusApplicationContextAware : Register ApplicationContext instances org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2ddc8ecb
+2026-03-11 13:39:29.007  INFO 8144 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-03-11 13:39:29.238  INFO 8144 --- [           main] org.quartz.impl.StdSchedulerFactory      : Using default implementation for ThreadExecutor
+2026-03-11 13:39:29.254  INFO 8144 --- [           main] org.quartz.core.SchedulerSignalerImpl    : Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-03-11 13:39:29.254  INFO 8144 --- [           main] org.quartz.core.QuartzScheduler          : Quartz Scheduler v.2.3.2 created.
+2026-03-11 13:39:29.255  INFO 8144 --- [           main] org.quartz.simpl.RAMJobStore             : RAMJobStore initialized.
+2026-03-11 13:39:29.255  INFO 8144 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler meta-data: Quartz Scheduler (v2.3.2) 'quartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 10 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-03-11 13:39:29.256  INFO 8144 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler 'quartzScheduler' initialized from an externally provided properties instance.
+2026-03-11 13:39:29.256  INFO 8144 --- [           main] org.quartz.impl.StdSchedulerFactory      : Quartz scheduler version: 2.3.2
+2026-03-11 13:39:29.256  INFO 8144 --- [           main] org.quartz.core.QuartzScheduler          : JobFactory set to: org.springframework.scheduling.quartz.SpringBeanJobFactory@6fff46bf
+2026-03-11 13:39:29.664  INFO 8144 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8123 (http) with context path '/api'
+2026-03-11 13:39:29.664  INFO 8144 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-03-11 13:39:29.667  INFO 8144 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-03-11 13:39:29.702  INFO 8144 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-03-11 13:39:30.025  INFO 8144 --- [           main] o.s.s.quartz.SchedulerFactoryBean        : Starting Quartz Scheduler now
+2026-03-11 13:39:30.025  INFO 8144 --- [           main] org.quartz.core.QuartzScheduler          : Scheduler quartzScheduler_$_NON_CLUSTERED started.
+2026-03-11 13:39:30.613  INFO 8144 --- [           main] s.a.ScheduledAnnotationBeanPostProcessor : No TaskScheduler/ScheduledExecutorService bean found for scheduled processing
+2026-03-11 13:39:30.626  INFO 8144 --- [           main] c.y.y.YuPictureBackendApplication        : Started YuPictureBackendApplication in 7.082 seconds (JVM running for 7.597)
+root@admin03:~# 
