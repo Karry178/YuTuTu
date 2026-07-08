@@ -16,14 +16,14 @@ spring:
     # 数据库 配置
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/yu_picture?useUnicode=true&characterEncoding=utf8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=GMT%2B8
+    url: jdbc:mysql://192.168.1.128:3306/yu_picture?useUnicode=true&characterEncoding=utf8&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=GMT%2B8
     username: root
     password: your_password_here
 
   # Redis 配置
   redis:
     database: 0
-    host: localhost
+    host: 192.168.1.128
     port: 6379
     timeout: 5000
     password: your_redis_password_here
@@ -46,7 +46,7 @@ spring:
       yu_picture: # 必须在ShardingSphere里再配置一次数据库连接
         type: com.zaxxer.hikari.HikariDataSource
         driver-class-name: com.mysql.cj.jdbc.Driver
-        url: jdbc:mysql://localhost:3306/yu_picture
+        url: jdbc:mysql://192.168.1.128:3306/yu_picture
         username: root
         password: your_password_here
     rules: # 定义分库分表的规则
@@ -67,7 +67,7 @@ spring:
             props:
               strategy: standard
               # 设置自定义的动态分表算法实现类的路径
-              algorithmClassName: com.yupi.yupicturebackend.manager.sharding.PictureShardingAlgorithm
+              algorithmClassName: com.yupi.yupicture.shared.sharding.PictureShardingAlgorithm.PictureShardingAlgorithm
     props:
       sql-show: true # 目的是打印出实际执行的sql
       # 确保允许执行DDL
@@ -102,7 +102,7 @@ knife4j:
       default:
         api-rule: package
         api-rule-resources:
-          - com.yupi.yupicturebackend.controller # 接口位置为controller包
+          - com.yupi.yupicture.interfaces.controller # 接口位置为controller包
 
 # 对象存储配置(腾讯云API) - 占位符，实际值在 application-local.yml 中
 cos:
